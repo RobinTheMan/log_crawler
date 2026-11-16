@@ -33,7 +33,7 @@ The crawler runs only when invoked. It does not connect directly to security dev
 Clone the repository:
 
 ```
-git clone https://github.com/stefanwest54/LogCrawler.git
+git clone https://github.com/RobinTheMan/log_crawler.git
 cd LogCrawler
 ```
 
