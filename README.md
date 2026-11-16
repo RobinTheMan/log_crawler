@@ -34,10 +34,10 @@ Clone the repository:
 
 ```
 git clone https://github.com/RobinTheMan/log_crawler.git
-cd LogCrawler
+cd log_crawler/LogCrawler
 ```
 
-Or download the ZIP from GitHub (Code > Download ZIP) and extract it. The extracted folder is named `LogCrawler-main`, so use `cd LogCrawler-main` in the steps below.
+Or download the ZIP from GitHub (Code > Download ZIP) and extract it. The extracted folder is named `LogCrawler-main`, so use `cd ~/LogCrawler-main` in the steps below.
 
 ### 2. Install dependencies
 
