@@ -107,8 +107,6 @@ Run every command from the repository root (the folder containing `Main`). Paths
 
 ```
 LogCrawler/
-|-- README.md
-|-- LICENSE
 |-- requirements.txt
 |-- Main/
 |   |-- LogCrawler_v3.py     # Workflow coordinator and CLI
