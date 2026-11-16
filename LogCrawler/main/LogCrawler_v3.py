@@ -1,4 +1,4 @@
-## Robert Wierzal & Stefan West || init 9/28/2026 || LogCrawler v2.0 ##
+## Robert Wierzal & Stefan West || init 9/28/2026 || LogCrawler v3.0 ##
 ## Processes pending JSONL logs, saves AI-assisted readable reports, and archives completed files. ##
 
 import argparse
