@@ -1,6 +1,6 @@
 # LogCrawler
 
-**Author:** Stefan West  **Updated:** 11/12/2026
+**Author:** Stefan West & Robert Wierzal **Updated:** 11/12/2026
 **LogCrawler Ver:** 3.0  **LogAnalyzer Ver:** 2.0  **AIReporter Ver:** 1.0
 
 A scheduled batch tool for analyzing JSON Lines (JSONL) web request logs exported or converted from IDS, firewall, or web-server sources. Place logs in `Logs/new_logs`; the crawler analyzes each eligible file, uses an AI model to write a readable, actionable incident report to `Reports`, and moves successfully processed logs to `Logs/old_logs`.
